@@ -1,0 +1,49 @@
+# Archivos ejecutables
+*.exe
+*.com
+*.dll
+*.so
+*.dylib
+
+# Archivos de Visual Basic 6.0
+*.vbw
+*.vbp.local
+*.frx.local
+*.cls.local
+*.frm.local
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+
+# Archivos del sistema
+Thumbs.db
+.DS_Store
+*.lnk
+
+# Bases de datos locales
+*.mdb
+*.accdb
+*.ldb
+
+# Archivos de Crystal Reports compilados
+*.rpt.bak
+
+# Directorio de builds
+bin/
+obj/
+dist/
+build/
+
+# Archivos grandes o de datos
+*.dat
+*.bin
+
+# Configuraciones locales
+config.local.*
+settings.local.*
